@@ -5,3 +5,5 @@ That's what the first programmer ever said.
 
 And now, I'm replicating it
  > Hello world :D 
+
+About us: 
